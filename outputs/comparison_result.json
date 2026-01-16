@@ -1,0 +1,33 @@
+{
+  "equivalent": false,
+  "message": "Flowcharts are NOT functionally equivalent:\nStructural difference: G1 has 9 nodes, G2 has 7 nodes (difference: 2)\nType mismatch: Type mismatch: Terminal: 6 vs 1, Process: 3 vs 5, Decision: 0 vs 1\nFlow difference: Edge mismatch: Missing in G2: 6 edges, Extra in G2: 4 edges",
+  "details": {
+    "node_comparison": "G1 has 9 nodes, G2 has 7 nodes (difference: 2)",
+    "edge_comparison": "Edge mismatch: Missing in G2: 6 edges, Extra in G2: 4 edges",
+    "flow_comparison": "Flow logic consistent: 0 branches, 0 merges",
+    "type_consistency": "Type mismatch: Terminal: 6 vs 1, Process: 3 vs 5, Decision: 0 vs 1"
+  },
+  "original_signature": {
+    "node_count": 9,
+    "edge_count": 8,
+    "type_distribution": {
+      "Process": 3,
+      "Terminal": 6
+    },
+    "branch_points": 0,
+    "merge_points": 0,
+    "max_path_length": 0
+  },
+  "regenerated_signature": {
+    "node_count": 7,
+    "edge_count": 6,
+    "type_distribution": {
+      "Process": 5,
+      "Terminal": 1,
+      "Decision": 1
+    },
+    "branch_points": 0,
+    "merge_points": 0,
+    "max_path_length": 0
+  }
+}
